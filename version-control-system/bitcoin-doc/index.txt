@@ -1,0 +1,5 @@
+Que es bitcoin ?
+
+Bitcoin (BTC) es una moneda digital descentralizada que permite la realización de transacciones sin necesidad de intermediarios. 
+Fue creado por Satoshi Nakamoto en 2008 y opera en una red de nodos peer-to-peer, lo que significa que no hay un único emisor o regulador. A diferencia de las monedas tradicionales, 
+Bitcoin tiene un suministro limitado de 21 millones de unidades, lo que le otorga un valor de almacén de riqueza.
